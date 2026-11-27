@@ -1,0 +1,5 @@
+# Keep this draft website out of search results until the production domain,
+# verified company details and launch content have been approved.
+User-agent: *
+Disallow: /
+Sitemap: https://YOUR-PRODUCTION-DOMAIN.example/sitemap.xml
